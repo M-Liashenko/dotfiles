@@ -1,0 +1,26 @@
+{
+  "terminal.explorerKind": "both",
+  "terminal.integrated.profiles.windows": {
+    "Git Bash": { "path": "C:\\Program Files\\Git\\bin\\bash.exe" }
+  },
+  "terminal.integrated.defaultProfile.windows": "Git Bash",
+
+  "workbench.settings.editor": "json",
+  "editor.hover.delay": 500,
+  "editor.tabSize": 2,
+  "workbench.colorTheme": "Atom One Dark",
+  "diffEditor.ignoreTrimWhitespace": false,
+  "window.zoomLevel": 1,
+  "window.commandCenter": false,
+  "workbench.layoutControl.enabled": false,
+  "[typescript]": {
+    "editor.defaultFormatter": "esbenp.prettier-vscode"
+  },
+  "javascript.updateImportsOnFileMove.enabled": "always",
+  "git.blame.editorDecoration.enabled": true,
+  "sonarlint.focusOnNewCode": false,
+  "editor.fontFamily": "'JetBrains Mono'",
+  "editor.fontLigatures": true,
+  "indentColorizer.excludedLanguages": ["typescript", "ts", "json"],
+  "indentColorizer.includedLanguages": ["scss", "html"]
+}

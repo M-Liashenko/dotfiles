@@ -1,0 +1,21 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Format Java with google-java-format",
+      "type": "shell",
+      "command": "java",
+      "args": [
+        "-jar",
+        "/c/Users/<user>/google-code-style/google-java-format-1.26.0-all-deps.jar",
+        "--replace",
+        "\"${file}\""
+      ],
+      "group": {
+        "kind": "build",
+        "isDefault": true
+      },
+      "problemMatcher": []
+    },
+  ]
+}
